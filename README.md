@@ -2,6 +2,8 @@
 
 A stunning, interactive WebGL-based image slider built with **Three.js** and Vanilla JavaScript. It features an infinite loop layout, smooth momentum scrolling, dynamic distortion effects based on scroll velocity, and seamless touch/drag interactions.
 
+<img width="1920" height="1080" alt="Screenshot 2026-02-26 163341" src="https://github.com/user-attachments/assets/6a776741-785b-44fb-b6b1-c400f23aa08c" />
+
 ## 🌟 Features
 
 - **WebGL Image Rendering:** Uses `THREE.PlaneGeometry` and `THREE.TextureLoader` to display high-quality images inside a 3D space.
